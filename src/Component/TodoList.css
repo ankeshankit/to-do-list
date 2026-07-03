@@ -1,0 +1,144 @@
+
+body {
+  background: #121212;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+.todo-container-app {
+  width: 420px;
+  margin: 50px auto;
+  background: #1e1e1e;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.6);
+  color: #fff;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+.todo-container-app h1 {
+  text-align: center;
+  margin-bottom: 18px;
+  font-size: 26px;
+  color: #00ffc3;
+  letter-spacing: 1px;
+}
+
+
+.todo-container-app form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.todo-container-app input {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #333;
+  background: #262626;
+  color: #fff;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.todo-container-app input:focus {
+  border-color: #00ffc3;
+  box-shadow: 0 0 8px rgba(0, 255, 195, 0.4);
+}
+
+.todo-container-app button {
+  background: #00ffc3;
+  border: none;
+  padding: 10px 18px;
+  color: #000;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.todo-container-app button:hover {
+  background: #00d9a6;
+  transform: scale(1.05);
+}
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.todo-list li {
+  background: #262626;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s ease-in-out;
+  border-left: 5px solid #00ffc3;
+
+  animation: slideUp 0.4s ease-in-out;
+}
+
+
+.todo-list li:hover {
+  background: #2e2e2e;
+  transform: translateY(-3px);
+}
+
+.todo-list li span {
+  cursor: pointer;
+  font-size: 18px;
+  color: #ffffff;
+  transition: 0.3s;
+}
+
+.completed span {
+  text-decoration: line-through;
+  color: #888;
+  transform: scale(0.97);
+}
+
+.todo-list button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 22px;
+  color: #ff4f4f;
+  transition: 0.3s;
+}
+
+.todo-list button:hover {
+  transform: scale(1.2);
+  color: #ff2e2e;
+}
+
+/* === ANIMATIONS === */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
